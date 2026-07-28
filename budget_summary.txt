@@ -1,0 +1,6 @@
+Personal Finance Summary
+------------------------
+Income: $3000.0
+Expenses: $1350.0
+Savings Goal: $500.0
+Remaining Balance: $1650.0
